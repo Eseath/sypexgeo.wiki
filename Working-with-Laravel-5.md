@@ -41,6 +41,13 @@ Update the database file:
 php artisan sxgeo:update
 ```
 
+For updating you need to specify link to database file through `dbFileURL` parameter in the config:
+
+* Countries — https://sypexgeo.net/files/SxGeoCountry.zip
+* Cities — https://sypexgeo.net/files/SxGeoCity_utf8.zip
+
+Default: https://sypexgeo.net/files/SxGeoCity_utf8.zip
+
 ## Example
 
 ```php
